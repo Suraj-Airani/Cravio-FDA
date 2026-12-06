@@ -1,0 +1,11 @@
+# secrets
+.env
+db.properties
+# build / IDE
+target/
+node_modules/
+dist/
+.classpath
+.project
+.settings/
+.idea/
