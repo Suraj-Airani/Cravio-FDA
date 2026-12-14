@@ -19,6 +19,15 @@ public class OrderDAOImpl extends BaseHibernateDAO implements OrderDAO {
     @Override
     public Order placeOrder(Order order, List<OrderItem> items, boolean clearUserCart) {
         return executeWrite(session -> {
+            if (clearUserCart) {
+                int cleared = session.createMutationQuery("DELETE FROM Cart c WHERE c.userId = :userId")
+                        .setParameter("userId", order.getUserId())
+                        .executeUpdate();
+                if (cleared == 0) {
+                    return null;
+                }
+            }
+
             session.persist(order);
             session.flush();
 
@@ -28,12 +37,6 @@ public class OrderDAOImpl extends BaseHibernateDAO implements OrderDAO {
                     item.setOrderId(orderId);
                 }
                 persistBatch(session, items);
-            }
-
-            if (clearUserCart) {
-                session.createMutationQuery("DELETE FROM Cart c WHERE c.userId = :userId")
-                        .setParameter("userId", order.getUserId())
-                        .executeUpdate();
             }
             return order;
         });
