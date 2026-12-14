@@ -9,3 +9,5 @@ dist/
 .project
 .settings/
 .idea/
+/.metadata/
+/Servers/

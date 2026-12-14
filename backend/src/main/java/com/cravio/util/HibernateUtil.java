@@ -11,8 +11,12 @@ public class HibernateUtil {
 
     private static SessionFactory buildSessionFactory() {
         try {
+            // Dotenv dotenv = Dotenv.configure()
+            // .ignoreIfMissing()
+            // .load();
             Dotenv dotenv = Dotenv.configure()
-                    .ignoreIfMissing()
+                    .directory("E:/Software/workspace/Cravio/backend")
+                    .filename(".env")
                     .load();
 
             String dbHost = System.getenv("DB_HOST") != null ? System.getenv("DB_HOST") : dotenv.get("DB_HOST");
@@ -28,7 +32,7 @@ public class HibernateUtil {
             if (dbHost == null || dbPort == null || dbName == null
                     || dbUser == null || dbPassword == null) {
                 throw new IllegalStateException("Database environment values are missing");
-//            	System.out.println("Database environment values are missing");
+                // System.out.println("Database environment values are missing");
             }
 
             // Concatenate the connection URL
@@ -37,7 +41,7 @@ public class HibernateUtil {
                     + dbPort + "/" + dbName
                     + "?sslMode=VERIFY_IDENTITY";
 
-//            System.out.println(url);
+            // System.out.println(url);
 
             Configuration configuration = new Configuration().configure();
             configuration.setProperty("hibernate.connection.url", url);
