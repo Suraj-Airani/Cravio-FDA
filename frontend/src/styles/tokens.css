@@ -1,0 +1,148 @@
+/*
+ * Cravio Design System Tokens
+ * Strictly mapped from DESIGN.md (Order Food Online from Delivery Restaurants)
+ */
+
+:root {
+  /* ========================================================================
+   * 1. Raw Palette Tokens (DESIGN.md exact hex values — no outside colors)
+   * ======================================================================== */
+  --color-1: #1C1C1C; /* Text Primary */
+  --color-2: #0E5020; /* Background Dark / High-Rating & Veg Trust */
+  --color-3: #0000EE; /* Text Primary Link */
+  --color-4: #696969; /* Text Primary Muted / Cuisine Copy */
+  --color-5: #FF5200; /* Accent Primary */
+  --color-6: #FFA700; /* Accent Warm / Secondary Badge */
+  --color-7: #828282; /* Text Secondary */
+  --color-8: #9C9C9C; /* Text Secondary Muted / Placeholders */
+  --color-9: #B5B5B5; /* Text Light */
+  --color-10: #CFCFCF; /* Text Light / Filter Borders */
+  --color-11: #E8E8E8; /* Border */
+  --color-12: #F8F8F8; /* Background */
+  --color-13: #FFFFFF; /* Surface / Text Light */
+
+  /* ========================================================================
+   * 2. Semantic Color Tokens (Referencing palette tokens by name)
+   * ======================================================================== */
+  --color-bg-page: var(--color-13);
+  --color-bg-subtle: var(--color-12);
+  --color-bg-dark: var(--color-2);
+  --color-surface: var(--color-13);
+  --color-surface-hover: var(--color-12);
+
+  --color-text-primary: var(--color-1);
+  --color-text-body: var(--color-4);
+  --color-text-secondary: var(--color-7);
+  --color-text-muted: var(--color-8);
+  --color-text-light: var(--color-9);
+  --color-text-placeholder: var(--color-10);
+  --color-text-inverse: var(--color-13);
+  --color-text-link: var(--color-3);
+
+  --color-accent: var(--color-5);
+  --color-accent-warm: var(--color-6);
+  --color-accent-tint: color-mix(in srgb, var(--color-5) 8%, var(--color-13));
+  --color-accent-tint-strong: color-mix(in srgb, var(--color-5) 14%, var(--color-13));
+  --color-accent-hover: color-mix(in srgb, var(--color-5) 88%, var(--color-1));
+  --color-dark-tint: color-mix(in srgb, var(--color-2) 10%, var(--color-13));
+  --color-warm-tint: color-mix(in srgb, var(--color-6) 14%, var(--color-13));
+
+  --color-border: var(--color-11);
+  --color-border-strong: var(--color-10);
+  --color-border-muted: var(--color-9);
+
+  /* Overlay scrims derived strictly from palette darks */
+  --color-overlay: color-mix(in srgb, var(--color-1) 58%, transparent);
+  --color-scrim-bottom: linear-gradient(
+    to top,
+    color-mix(in srgb, var(--color-1) 82%, transparent) 0%,
+    color-mix(in srgb, var(--color-1) 24%, transparent) 55%,
+    transparent 100%
+  );
+
+  /* ========================================================================
+   * 3. Typography Tokens (DESIGN.md Font stack, weights & line heights)
+   * ======================================================================== */
+  --font-family-base: 'Okra', 'Plus Jakarta Sans', 'Times New Roman', sans-serif;
+
+  /* Weights */
+  --font-light: 300;
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+
+  /* Type scale (visible editorial scale mapped from DESIGN.md) */
+  --text-caption: 12px;     /* text-lg in scraped table: metadata, pills */
+  --text-body: 14px;        /* text-xl: body copy, cuisines, nav actions */
+  --text-subhead: 16px;     /* text-2xl: inputs, tabs, subheadings */
+  --text-card: 18px;        /* text-3xl: card titles, modal titles */
+  --text-title: 20px;       /* text-4xl: dish category titles, localities */
+  --text-heading: 30px;     /* text-9: main section headings */
+
+  /* Exact line heights from DESIGN.md */
+  --lh-tight: 12px;
+  --lh-xs: 16px;
+  --lh-sm: 17px;
+  --lh-md: 18px;
+  --lh-body: 20.4px;
+  --lh-base: 21px;
+  --lh-card: 27px;
+  --lh-title: 32px;
+  --lh-heading: 36px;
+
+  /* ========================================================================
+   * 4. Spacing Scale (DESIGN.md Base unit 4px, space-1..space-18)
+   * ======================================================================== */
+  --space-1: 1px;
+  --space-2: 2px;
+  --space-3: 3px;
+  --space-4: 4px;
+  --space-5: 5px;
+  --space-6: 6px;
+  --space-7: 8px;
+  --space-8: 10px;
+  --space-9: 12px;
+  --space-10: 14px;
+  --space-11: 16px;
+  --space-12: 17px;
+  --space-13: 20px;
+  --space-14: 25px;
+  --space-15: 32px;
+  --space-16: 36px;
+  --space-17: 40px;
+  --space-18: 210px;
+
+  /* ========================================================================
+   * 5. Shapes / Border Radii (Pinned strictly to DESIGN.md detected set)
+   * ======================================================================== */
+  --radius-ribbon: 0px 2px 2px 0px;
+  --radius-md: 2px;
+  --radius-lg: 4px;
+  --radius-xl: 6px;
+  --radius-pill: 8px;
+  --radius-card: 15px;
+  --radius-circle: 50%;
+
+  /* ========================================================================
+   * 6. Elevation Shadows (Exact DESIGN.md shadow tokens)
+   * ======================================================================== */
+  --shadow-sm: rgb(232, 232, 232) 0px -0.5px 0px 0px inset;
+  --shadow-md: rgba(54, 54, 54, 0.06) 0px 1px 2px 0px;
+  --shadow-lg: rgba(0, 0, 0, 0.2) 0px 3px 5px -1px,
+    rgba(0, 0, 0, 0.14) 0px 6px 10px 0px,
+    rgba(0, 0, 0, 0.12) 0px 1px 18px 0px;
+  --shadow-xl: rgba(28, 28, 28, 0.08) 0px 2px 8px 0px;
+  --shadow-card: rgba(0, 0, 0, 0.08) 0px 3px 12px 0px;
+
+  /* ========================================================================
+   * 7. Motion Tokens (DESIGN.md durations & curves)
+   * ======================================================================== */
+  --duration-base: 0.25s;
+  --duration-slow: 0.45s;
+  --ease-out: ease-out;
+  --ease-in-out: ease-in-out;
+  --ease-drawer: cubic-bezier(0.52, 0.16, 0.24, 1);
+
+  /* Layout width */
+  --container-width: 1100px;
+}

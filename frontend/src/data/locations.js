@@ -1,0 +1,83 @@
+export const CITIES = [
+  {
+    id: 'bengaluru',
+    name: 'Bengaluru',
+    state: 'Karnataka',
+    country: 'India',
+    defaultLocality: 'Indiranagar',
+    localities: [
+      { name: 'Indiranagar', placesCount: 385, etaOffset: 0 },
+      { name: 'Koramangala', placesCount: 412, etaOffset: 2 },
+      { name: 'HSR Layout', placesCount: 290, etaOffset: 3 },
+      { name: 'Whitefield', placesCount: 340, etaOffset: 5 },
+      { name: 'Jayanagar', placesCount: 245, etaOffset: 4 },
+      { name: 'MG Road', placesCount: 180, etaOffset: 1 },
+      { name: 'Electronic City', placesCount: 210, etaOffset: 6 },
+      { name: 'Malleswaram', placesCount: 165, etaOffset: 4 },
+      { name: 'JP Nagar', placesCount: 274, etaOffset: 3 },
+      { name: 'Marathahalli', placesCount: 318, etaOffset: 4 },
+      { name: 'BTM Layout', placesCount: 356, etaOffset: 2 },
+      { name: 'Rajajinagar', placesCount: 152, etaOffset: 5 },
+    ],
+  },
+  {
+    id: 'mumbai',
+    name: 'Mumbai',
+    state: 'Maharashtra',
+    country: 'India',
+    defaultLocality: 'Bandra West',
+    localities: [
+      { name: 'Bandra West', placesCount: 440, etaOffset: 0 },
+      { name: 'Andheri West', placesCount: 510, etaOffset: 3 },
+      { name: 'Lower Parel', placesCount: 280, etaOffset: 2 },
+      { name: 'Powai', placesCount: 265, etaOffset: 4 },
+      { name: 'Juhu', placesCount: 195, etaOffset: 2 },
+      { name: 'Colaba', placesCount: 170, etaOffset: 5 },
+    ],
+  },
+  {
+    id: 'delhi',
+    name: 'Delhi NCR',
+    state: 'Delhi',
+    country: 'India',
+    defaultLocality: 'Connaught Place',
+    localities: [
+      { name: 'Connaught Place', placesCount: 390, etaOffset: 0 },
+      { name: 'Hauz Khas', placesCount: 260, etaOffset: 2 },
+      { name: 'Cyber Hub, Gurugram', placesCount: 320, etaOffset: 4 },
+      { name: 'Saket', placesCount: 245, etaOffset: 3 },
+      { name: 'Rajouri Garden', placesCount: 295, etaOffset: 3 },
+      { name: 'Noida Sector 18', placesCount: 275, etaOffset: 5 },
+    ],
+  },
+  {
+    id: 'hyderabad',
+    name: 'Hyderabad',
+    state: 'Telangana',
+    country: 'India',
+    defaultLocality: 'Jubilee Hills',
+    localities: [
+      { name: 'Jubilee Hills', placesCount: 330, etaOffset: 0 },
+      { name: 'Banjara Hills', placesCount: 295, etaOffset: 2 },
+      { name: 'Gachibowli', placesCount: 360, etaOffset: 4 },
+      { name: 'Madhapur', placesCount: 410, etaOffset: 3 },
+    ],
+  },
+];
+
+export const DEFAULT_SAVED_ADDRESSES = [
+  {
+    id: 'addr-1',
+    label: 'Home',
+    line1: 'Flat 402, Palm Grove Residency, 12th Main',
+    line2: 'HAL 2nd Stage, Indiranagar, Bengaluru 560038',
+    instructions: 'Leave at security gate or ring doorbell twice',
+  },
+  {
+    id: 'addr-2',
+    label: 'Work',
+    line1: 'Floor 5, Citrus Tech Park, 100 Feet Road',
+    line2: 'Indiranagar, Bengaluru 560008',
+    instructions: 'Call on arrival near Tower B reception',
+  },
+];
